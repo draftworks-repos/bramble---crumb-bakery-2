@@ -1,0 +1,6 @@
+{
+  "name": "Bramble & Crumb Bakery",
+  "description": "Playful neighborhood bakery and cafe showcase featuring sourdough loaves, laminated pastries, celebration cakes, and daily bakes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
